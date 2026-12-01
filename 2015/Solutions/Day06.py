@@ -1,3 +1,5 @@
+from pathlib import Path
+
 # State: 1 - ON, 2 - OFF, 3 - Toggle
 def update_lights(lights_grid, state, start, finish):
     start_x, start_y = map(int, start.split(","))
@@ -19,7 +21,7 @@ def update_lights(lights_grid, state, start, finish):
     return lights_grid
 
 
-file_path = "2015/inputs/06.txt"
+file_path = Path(__file__).resolve().parent.parent / "Inputs" / "day06.txt"
 
 with open(file_path, "r") as file:
     file_contents = file.readlines()

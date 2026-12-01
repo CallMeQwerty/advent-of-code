@@ -1,3 +1,5 @@
+from pathlib import Path
+
 def move(pos, char):
     if char == '^':
         pos += 1j  # Move up (complex number addition)
@@ -9,7 +11,7 @@ def move(pos, char):
         pos -= 1   # Move left
     return pos
 
-file_path = "2015/inputs/03.txt"
+file_path = Path(__file__).resolve().parent.parent / "Inputs" / "day03.txt"
 
 with open(file_path, "r") as file:
     file_contents = file.read()

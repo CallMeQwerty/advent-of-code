@@ -59,10 +59,10 @@ Enter a day number to run it, `0` to quit.
 
 ### 2015
 
-Requires Python 3. Run the scripts from the repository root, they read `2015/inputs/NN.txt` relative to it:
+Requires Python 3. Each day is its own script:
 
 ```bash
-python 2015/01.py
+python 2015/Solutions/Day01.py
 ```
 
 ## Puzzle inputs
@@ -71,7 +71,7 @@ Puzzle inputs are not committed, as [Advent of Code asks](https://adventofcode.c
 
 | Year | Input file | Example |
 | :--: | :--------- | :------ |
-| 2015 | `2015/inputs/NN.txt` | `2015/inputs/01.txt` |
+| 2015 | `2015/Inputs/dayNN.txt` | `2015/Inputs/day01.txt` |
 | 2023 | `2023/Inputs/NN.txt` | `2023/Inputs/01.txt` |
 | 2025 | `2025/Inputs/dayNN.txt` | `2025/Inputs/day01.txt` |
 | 2026 | `2026/Inputs/dayNN.txt` | `2026/Inputs/day01.txt` |
@@ -81,7 +81,8 @@ Puzzle inputs are not committed, as [Advent of Code asks](https://adventofcode.c
 ```text
 advent-of-code/
 ├── 2015/              Python, one script per day
-│   └── inputs/        puzzle inputs, not committed
+│   ├── Solutions/     Day01.py ... Day08.py
+│   └── Inputs/        puzzle inputs, not committed
 ├── 2023/              AoC23 console app, .NET 8
 │   ├── Solutions/     Day_01.cs ... Day_14.cs
 │   └── Inputs/        puzzle inputs, not committed

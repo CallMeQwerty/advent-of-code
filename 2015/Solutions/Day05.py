@@ -1,4 +1,6 @@
-file_path = "2015/inputs/05.txt"
+from pathlib import Path
+
+file_path = Path(__file__).resolve().parent.parent / "Inputs" / "day05.txt"
 
 with open(file_path, "r") as file:
     file_contents = file.readlines()

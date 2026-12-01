@@ -1,6 +1,7 @@
 import hashlib 
+from pathlib import Path
 
-file_path = "2015/inputs/04.txt"
+file_path = Path(__file__).resolve().parent.parent / "Inputs" / "day04.txt"
 
 with open(file_path, "r") as file:
     file_contents = file.read()

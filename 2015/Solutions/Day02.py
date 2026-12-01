@@ -1,4 +1,6 @@
-file_path = "2015/inputs/02.txt"
+from pathlib import Path
+
+file_path = Path(__file__).resolve().parent.parent / "Inputs" / "day02.txt"
 
 total = 0
 ribbon = 0
