@@ -4,7 +4,7 @@
 
 My solutions to [Advent of Code](https://adventofcode.com), one folder and one project per year.
 
-![.NET](https://img.shields.io/badge/.NET-8%20%7C%2010-512BD4?logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-8%20%7C%2010%20%7C%2011-512BD4?logo=dotnet&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)
 
 </div>
@@ -16,12 +16,24 @@ My solutions to [Advent of Code](https://adventofcode.com), one folder and one p
 | 2015 | Python 3 | [`2015/`](2015) | [adventofcode.com/2015](https://adventofcode.com/2015) | [Megathreads](https://www.reddit.com/r/adventofcode/wiki/archives/solution_megathreads/2015/) |
 | 2023 | C# on .NET 8 | [`2023/`](2023) | [adventofcode.com/2023](https://adventofcode.com/2023) | [Megathreads](https://www.reddit.com/r/adventofcode/wiki/archives/solution_megathreads/2023/) |
 | 2025 | C# on .NET 10 | [`2025/`](2025) | [adventofcode.com/2025](https://adventofcode.com/2025) | [Megathreads](https://www.reddit.com/r/adventofcode/wiki/archives/solution_megathreads/2025/) |
+| 2026 | C# on .NET 11 | [`2026/`](2026) | [adventofcode.com/2026](https://adventofcode.com/2026) | [Megathreads](https://www.reddit.com/r/adventofcode/wiki/archives/solution_megathreads/2026/) |
 
 ## Progress
 
 ![Stars per day for each year](progress/progress.svg)
 
 ## Running the solutions
+
+### 2026
+
+Requires the [.NET 11 SDK](https://dotnet.microsoft.com/download/dotnet/11.0).
+
+```bash
+cd 2026
+dotnet run
+```
+
+An interactive menu built with [Spectre.Console](https://spectreconsole.net/) lists the solved days and prints both answers with their run time.
 
 ### 2025
 
@@ -32,7 +44,7 @@ cd 2025
 dotnet run
 ```
 
-An interactive menu built with [Spectre.Console](https://spectreconsole.net/) lists the solved days and prints both answers with their run time.
+Same interactive menu as 2026.
 
 ### 2023
 
@@ -62,6 +74,7 @@ Puzzle inputs are not committed, as [Advent of Code asks](https://adventofcode.c
 | 2015 | `2015/inputs/NN.txt` | `2015/inputs/01.txt` |
 | 2023 | `2023/Inputs/NN.txt` | `2023/Inputs/01.txt` |
 | 2025 | `2025/Inputs/dayNN.txt` | `2025/Inputs/day01.txt` |
+| 2026 | `2026/Inputs/dayNN.txt` | `2026/Inputs/day01.txt` |
 
 ## Repository layout
 
@@ -75,6 +88,10 @@ advent-of-code/
 ├── 2025/              AoC25 console app, .NET 10
 │   ├── Core/          ISolution, SolutionRunner, InputHelper
 │   ├── Solutions/     Day01.cs ... Day05.cs
+│   └── Inputs/        puzzle inputs, not committed
+├── 2026/              AoC26 console app, .NET 11
+│   ├── Core/          ISolution, SolutionRunner, InputHelper
+│   ├── Solutions/     Day01.cs ...
 │   └── Inputs/        puzzle inputs, not committed
 ├── progress/          progress card: progress.txt, render.py, progress.svg
 └── README.md
