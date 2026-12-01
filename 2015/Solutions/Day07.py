@@ -1,3 +1,5 @@
+from pathlib import Path
+
 def find_value(var_name):
     if (var_name.isdigit()):
        return int(var_name)
@@ -22,7 +24,7 @@ def find_value(var_name):
             results[var_name] = val
         return results[var_name]
 
-file_path = "2015/inputs/07.txt"
+file_path = Path(__file__).resolve().parent.parent / "Inputs" / "day07.txt"
 
 with open(file_path, "r") as file:
     file_contents = file.readlines()

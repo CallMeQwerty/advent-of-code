@@ -1,6 +1,7 @@
 import ast
+from pathlib import Path
 
-file_path = "2015/inputs/08.txt"
+file_path = Path(__file__).resolve().parent.parent / "Inputs" / "day08.txt"
 
 char_count = 0
 with open(file_path, "r") as file:
