@@ -63,7 +63,7 @@ cd 2025
 dotnet run
 ```
 
-An interactive menu built with [Spectre.Console](https://spectreconsole.net/) lists the solved days and prints both answers with their run time. Inputs are not committed: save yours as `2025/Inputs/dayNN.txt`, for example `day01.txt`.
+An interactive menu built with [Spectre.Console](https://spectreconsole.net/) lists the solved days and prints both answers with their run time.
 
 ### 2023
 
@@ -74,7 +74,7 @@ cd 2023
 dotnet run
 ```
 
-Enter a day number to run it, `0` to quit. Inputs are in `2023/Inputs/`.
+Enter a day number to run it, `0` to quit.
 
 ### 2015
 
@@ -83,6 +83,16 @@ Requires Python 3. Run the scripts from the repository root, they read `2015/inp
 ```bash
 python 2015/01.py
 ```
+
+## Puzzle inputs
+
+Puzzle inputs are not committed, as [Advent of Code asks](https://adventofcode.com/about). Download yours from each puzzle page and save it where the year expects it:
+
+| Year | Input file | Example |
+| :--: | :--------- | :------ |
+| 2015 | `2015/inputs/NN.txt` | `2015/inputs/01.txt` |
+| 2023 | `2023/Inputs/NN.txt` | `2023/Inputs/01.txt` |
+| 2025 | `2025/Inputs/dayNN.txt` | `2025/Inputs/day01.txt` |
 
 ## Adding a new day
 
@@ -116,14 +126,14 @@ A new year gets its own folder and project, for example `2026/AoC26.csproj`, plu
 ```text
 advent-of-code/
 ├── 2015/              Python, one script per day
-│   └── inputs/
+│   └── inputs/        puzzle inputs, not committed
 ├── 2023/              AoC23 console app, .NET 8
 │   ├── Solutions/     Day_01.cs ... Day_14.cs
-│   └── Inputs/
+│   └── Inputs/        puzzle inputs, not committed
 ├── 2025/              AoC25 console app, .NET 10
 │   ├── Core/          ISolution, SolutionRunner, InputHelper
 │   ├── Solutions/     Day01.cs ... Day05.cs
-│   └── Inputs/        your puzzle inputs, not committed
+│   └── Inputs/        puzzle inputs, not committed
 └── README.md
 ```
 
