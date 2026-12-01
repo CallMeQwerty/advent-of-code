@@ -11,22 +11,15 @@ My solutions to [Advent of Code](https://adventofcode.com), one folder and one p
 
 ## Years
 
-| Year | Language | Stars | Solutions | Puzzles | Community |
-| :--: | :------- | :---: | :-------- | :------ | :-------- |
-| 2015 | Python 3 | 16 / 50 | [`2015/`](2015) | [adventofcode.com/2015](https://adventofcode.com/2015) | [Megathreads](https://www.reddit.com/r/adventofcode/wiki/archives/solution_megathreads/2015/) |
-| 2023 | C# on .NET 8 | 25 / 50 | [`2023/`](2023) | [adventofcode.com/2023](https://adventofcode.com/2023) | [Megathreads](https://www.reddit.com/r/adventofcode/wiki/archives/solution_megathreads/2023/) |
-| 2025 | C# on .NET 10 | 10 / 24 | [`2025/`](2025) | [adventofcode.com/2025](https://adventofcode.com/2025) | [Megathreads](https://www.reddit.com/r/adventofcode/wiki/archives/solution_megathreads/2025/) |
+| Year | Language | Solutions | Puzzles | Community |
+| :--: | :------- | :-------- | :------ | :-------- |
+| 2015 | Python 3 | [`2015/`](2015) | [adventofcode.com/2015](https://adventofcode.com/2015) | [Megathreads](https://www.reddit.com/r/adventofcode/wiki/archives/solution_megathreads/2015/) |
+| 2023 | C# on .NET 8 | [`2023/`](2023) | [adventofcode.com/2023](https://adventofcode.com/2023) | [Megathreads](https://www.reddit.com/r/adventofcode/wiki/archives/solution_megathreads/2023/) |
+| 2025 | C# on .NET 10 | [`2025/`](2025) | [adventofcode.com/2025](https://adventofcode.com/2025) | [Megathreads](https://www.reddit.com/r/adventofcode/wiki/archives/solution_megathreads/2025/) |
 
 ## Progress
 
-```text
-Day    1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25
-2015  ** ** ** ** ** ** ** ** ·· ·· ·· ·· ·· ·· ·· ·· ·· ·· ·· ·· ·· ·· ·· ·· ··
-2023  ** ** ** ** ** ** ** ** ** *· ** *· ** *· ·· ·· ·· ·· ·· ·· ·· ·· ·· ·· ··
-2025  ** ** ** ** ** ·· ·· ·· ·· ·· ·· ··
-```
-
-`**` both parts, `*·` part 1 only, `··` not solved yet. Advent of Code 2025 has 12 days.
+![Stars per day for each year](progress/progress.svg)
 
 ## Running the solutions
 
@@ -83,6 +76,7 @@ advent-of-code/
 │   ├── Core/          ISolution, SolutionRunner, InputHelper
 │   ├── Solutions/     Day01.cs ... Day05.cs
 │   └── Inputs/        puzzle inputs, not committed
+├── progress/          progress card: progress.txt, render.py, progress.svg
 └── README.md
 ```
 
