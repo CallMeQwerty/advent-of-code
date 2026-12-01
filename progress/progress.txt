@@ -1,0 +1,8 @@
+# Advent of Code progress, one line per year: <year> <one digit per day>
+#   2 = both parts solved, 1 = part 1 only, 0 = not solved yet
+# The number of digits is the number of days that year has (25, or 12 from 2025 on).
+# After editing, run from the repository root:  python progress/render.py
+
+2015 2222222200000000000000000
+2023 2222222221212100000000000
+2025 222220000000
