@@ -90,7 +90,7 @@ advent-of-code/
 │   ├── Solutions/     Day01.cs ... Day05.cs
 │   └── Inputs/        puzzle inputs, not committed
 ├── 2026/              AoC26 console app, .NET 11
-│   ├── Core/          ISolution, SolutionRunner, InputHelper
+│   ├── Core/          ISolution, SolutionRunner, InputReader, InputParsing
 │   ├── Solutions/     Day01.cs ...
 │   └── Inputs/        puzzle inputs, not committed
 ├── progress/          progress card: progress.txt, render.py, progress.svg
