@@ -2,6 +2,7 @@
 obj/
 /2023/bin/Debug/net8.0
 /2025/bin/
+/2026/bin/
 
 # Puzzle inputs stay local
 /*/inputs/*.txt
