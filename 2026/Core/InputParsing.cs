@@ -1,0 +1,36 @@
+﻿using System.Globalization;
+
+namespace AoC26.Core;
+
+/// <summary>
+/// Ways of turning puzzle input text into something a solution can work with.
+/// Add a method here whenever a puzzle needs a new shape.
+/// </summary>
+public static class InputParsing
+{
+    /// <summary>
+    /// Splits the input into lines. Windows and Unix line endings both work and the trailing empty line is dropped.
+    /// </summary>
+    /// <param name="input">The input text.</param>
+    /// <returns>One string per line. Empty lines inside the input are kept.</returns>
+    public static List<string> Lines(this string input)
+    {
+        var text = input.ReplaceLineEndings("\n").TrimEnd('\n');
+
+        if (text.Length == 0) return [];
+
+        return [.. text.Split('\n')];
+    }
+
+    /// <summary>
+    /// Splits the input into lines and parses every line to the given type.
+    /// </summary>
+    /// <typeparam name="T">The type of one line, e.g. long, int or ulong.</typeparam>
+    /// <param name="input">The input text.</param>
+    /// <returns>One parsed value per line.</returns>
+    /// <exception cref="FormatException">Thrown if a line cannot be parsed to the given type.</exception>
+    public static List<T> Lines<T>(this string input) where T : IParsable<T>
+    {
+        return [.. input.Lines().Select(line => T.Parse(line, CultureInfo.InvariantCulture))];
+    }
+}

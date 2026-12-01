@@ -65,7 +65,7 @@ void RunSolution(int day, ISolution solution)
     try
     {
         // Get input for current day
-        var input = InputHelper.ReadInput(day);
+        var input = InputReader.ReadText($"day{day:D2}");
 
         // Part 1
         object? result1 = null;
@@ -117,6 +117,7 @@ void RunSolution(int day, ISolution solution)
     catch (FileNotFoundException ex)
     {
         AnsiConsole.MarkupLine($"[red]Error:[/] {Markup.Escape(ex.Message)}");
+        AnsiConsole.MarkupLine($"Get your input from: https://adventofcode.com/2026/day/{day}/input");
     }
     catch (Exception ex)
     {
