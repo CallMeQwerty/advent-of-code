@@ -33,4 +33,14 @@ public static class InputParsing
     {
         return [.. input.Lines().Select(line => T.Parse(line, CultureInfo.InvariantCulture))];
     }
+
+    /// <summary>
+    /// Splits a one-line input into its characters. The trailing line ending is dropped.
+    /// </summary>
+    /// <param name="input">The input text, a single line.</param>
+    /// <returns>One char per character of the line, in order.</returns>
+    public static List<char> Chars(this string input)
+    {
+        return [.. input.TrimEnd('\r', '\n')];
+    }
 }
