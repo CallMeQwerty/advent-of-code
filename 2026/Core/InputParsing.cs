@@ -43,4 +43,15 @@ public static class InputParsing
     {
         return [.. input.TrimEnd('\r', '\n')];
     }
+
+    /// <summary>
+    /// Reads the input as a rectangular grid of characters, one row per line.
+    /// </summary>
+    /// <param name="input">The input text.</param>
+    /// <returns>The grid, with (0, 0) at the top left corner.</returns>
+    /// <exception cref="ArgumentException">Thrown if the lines are not all the same length.</exception>
+    public static Grid Grid(this string input)
+    {
+        return new Grid(input.Lines());
+    }
 }
