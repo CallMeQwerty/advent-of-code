@@ -45,6 +45,26 @@ public static class InputParsing
     }
 
     /// <summary>
+    /// Joins all lines into one, dropping the line breaks, and splits it into its characters.
+    /// </summary>
+    /// <param name="input">The input text.</param>
+    /// <returns>Every character of the input except the line breaks, in order.</returns>
+    public static List<char> JoinedChars(this string input)
+    {
+        return [.. string.Concat(input.Lines())];
+    }
+
+    /// <summary>
+    /// Splits the input into lines and every line into its characters. Lines may differ in length.
+    /// </summary>
+    /// <param name="input">The input text.</param>
+    /// <returns>One list of chars per line.</returns>
+    public static List<List<char>> CharLines(this string input)
+    {
+        return [.. input.Lines().Select(line => line.ToList())];
+    }
+
+    /// <summary>
     /// Reads the input as a rectangular grid of characters, one row per line.
     /// </summary>
     /// <param name="input">The input text.</param>
