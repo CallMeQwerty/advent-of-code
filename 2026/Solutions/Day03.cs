@@ -7,7 +7,7 @@ public class Day03 : ISolution
     public string Title => "Day 3: Foggy Forest";
 
     // Implementation for Part 1
-    public long SolvePart1(string input)
+    public string SolvePart1(string input)
     {
         var grid = input.Grid();
         var trees = grid.FindAll('#');
@@ -29,11 +29,11 @@ public class Day03 : ISolution
             }
         }
 
-        return total;
+        return total.ToString();
     }
 
     // Implementation for Part 2
-    public long SolvePart2(string input)
+    public string SolvePart2(string input)
     {
         var grid = input.Grid();
         var trees = grid.FindAll('#');
@@ -55,6 +55,6 @@ public class Day03 : ISolution
             }
         }
 
-        return total;
+        return total.ToString();
     }
 }

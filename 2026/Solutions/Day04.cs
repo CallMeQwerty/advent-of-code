@@ -7,7 +7,7 @@ public class Day04 : ISolution
     public string Title => "Day 4: Perilous Pier";
 
     // Implementation for Part 1
-    public long SolvePart1(string input)
+    public string SolvePart1(string input)
     {
         var lines = input.CharLines();
         long total = 0;
@@ -17,15 +17,15 @@ public class Day04 : ISolution
             total += ShortestPattern(line);
         }
 
-        return total;
+        return total.ToString();
     }
 
     // Implementation for Part 2
-    public long SolvePart2(string input)
+    public string SolvePart2(string input)
     {
         var line = input.JoinedChars();
 
-        return ShortestPattern(line);
+        return ShortestPattern(line).ToString();
     }
 
     // The shortest pattern length that fills the line on repeat. A pattern as long as the line always fits.

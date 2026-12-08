@@ -7,7 +7,7 @@ public class Day06 : ISolution
     public string Title => "Day 6: Obscured Airfield";
 
     // Implementation for Part 1
-    public long SolvePart1(string input)
+    public string SolvePart1(string input)
     {
         var connections = ParseConnections(input);
 
@@ -15,11 +15,11 @@ public class Day06 : ISolution
         var farthest = connections.Keys.ToDictionary(id => id, id => Distances(connections, id).Values.Max());
 
         // The middle is the ID whose farthest ID is the closest
-        return farthest.MinBy(pair => pair.Value).Key;
+        return farthest.MinBy(pair => pair.Value).Key.ToString();
     }
 
     // Implementation for Part 2
-    public long SolvePart2(string input)
+    public string SolvePart2(string input)
     {
         var connections = ParseConnections(input);
         var positions = GridPositions(connections);
@@ -32,8 +32,7 @@ public class Day06 : ISolution
             new KnownPosition(3, new Point(56, 35)),
         ]);
 
-        // Both numbers written one after the other, e.g. (12, 34) = 1234
-        return long.Parse($"{position.X}{position.Y}");
+        return $"{position.X},{position.Y}";
     }
 
     // Each line is "ID-connection,connection,...", e.g. 256-237,1138,1310. Fill ID's connections both ways
