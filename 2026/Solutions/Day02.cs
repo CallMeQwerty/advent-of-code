@@ -9,15 +9,15 @@ public class Day02 : ISolution
     private static readonly List<char> Pattern = ['r', 'o', 'y', 'g', 'b', 'v'];
 
     // Implementation for Part 1
-    public long SolvePart1(string input)
+    public string SolvePart1(string input)
     {
         var chars = input.Chars();
 
-        return (long)Distance(chars);
+        return Distance(chars).ToString();
     }
 
     // Implementation for Part 2
-    public long SolvePart2(string input)
+    public string SolvePart2(string input)
     {
         var counts = input.Chars().CountBy(c => c).ToDictionary();
 
@@ -34,7 +34,7 @@ public class Day02 : ISolution
             }
         }
 
-        return (long)Distance(longest);
+        return Distance(longest).ToString();
     }
 
     // Walks the pattern from its start, always moving at least once, until each char is matched

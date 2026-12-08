@@ -7,7 +7,7 @@ public class Day01 : ISolution
     public string Title => "Day 1: Dusty Shed";
 
     // Implementation for Part 1
-    public long SolvePart1(string input)
+    public string SolvePart1(string input)
     {
         var numbers = input.Lines<int>();
 
@@ -17,11 +17,11 @@ public class Day01 : ISolution
             .Take(3)
             .Select(group => group.Key)];
 
-        return (long)mostFrequent[0] * mostFrequent[1] * mostFrequent[2];
+        return ((long)mostFrequent[0] * mostFrequent[1] * mostFrequent[2]).ToString();
     }
 
     // Implementation for Part 2
-    public long SolvePart2(string input)
+    public string SolvePart2(string input)
     {
         var numbers = input.Lines<int>();
 
@@ -31,6 +31,6 @@ public class Day01 : ISolution
             .Take(3)
             .Select(group => group.Key)];
 
-        return (long)leastFrequent[0] * leastFrequent[1] * leastFrequent[2];
+        return ((long)leastFrequent[0] * leastFrequent[1] * leastFrequent[2]).ToString();
     }
 }

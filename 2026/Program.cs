@@ -68,7 +68,7 @@ void RunSolution(int day, ISolution solution)
         var input = InputReader.ReadText($"day{day:D2}");
 
         // Part 1
-        object? result1 = null;
+        var result1 = "";
         var sw1 = Stopwatch.StartNew();
 
         AnsiConsole.Status()
@@ -83,7 +83,7 @@ void RunSolution(int day, ISolution solution)
         AnsiConsole.MarkupLine("[green]✓ Completed Part 1[/]");
 
         // Part 2
-        object? result2 = null;
+        var result2 = "";
         var sw2 = Stopwatch.StartNew();
 
         AnsiConsole.Status()
@@ -107,8 +107,9 @@ void RunSolution(int day, ISolution solution)
             .AddColumn(new TableColumn("[green bold]Answer[/]").RightAligned())
             .AddColumn(new TableColumn("[green bold]Time[/]").RightAligned());
 
-        table.AddRow("Part 1", $"[bold]{result1}[/]", $"[dim]{FormatTime(sw1.Elapsed)}[/]");
-        table.AddRow("Part 2", $"[bold]{result2}[/]", $"[dim]{FormatTime(sw2.Elapsed)}[/]");
+        // Answers are text now, so escape them: a [ or ] in an answer would otherwise be read as markup
+        table.AddRow("Part 1", $"[bold]{Markup.Escape(result1)}[/]", $"[dim]{FormatTime(sw1.Elapsed)}[/]");
+        table.AddRow("Part 2", $"[bold]{Markup.Escape(result2)}[/]", $"[dim]{FormatTime(sw2.Elapsed)}[/]");
         table.AddRow("[dim]Total[/]", "", $"[bold]{FormatTime(sw1.Elapsed + sw2.Elapsed)}[/]");
 
         AnsiConsole.Write(table);

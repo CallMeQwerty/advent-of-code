@@ -18,7 +18,7 @@ public class Day05 : ISolution
     ];
 
     // Implementation for Part 1
-    public long SolvePart1(string input)
+    public string SolvePart1(string input)
     {
         // Every sequence of three operations from 0, repeats allowed.
         HashSet<long> outcomes = [];
@@ -34,11 +34,11 @@ public class Day05 : ISolution
             }
         }
 
-        return outcomes.Sum();
+        return outcomes.Sum().ToString();
     }
 
     // Implementation for Part 2
-    public long SolvePart2(string input)
+    public string SolvePart2(string input)
     {
         // Every number that resulted by any operation till the limit of 4 digits, starting from 0.
         HashSet<long> seen = [0];
@@ -59,7 +59,7 @@ public class Day05 : ISolution
             }
         }
 
-        return seen.Sum();
+        return seen.Sum().ToString();
     }
 
     private static long Append(long number, long digit) => number * 10 + digit;
